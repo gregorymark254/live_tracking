@@ -1,0 +1,6 @@
+2025-10-28 20:02:34,250 - INFO - Updating subscribed topics to: frozenset({'driver-location'})
+2025-10-28 20:02:34,250 - ERROR - [x] Kafka consumer error: 'NoneType' object is not iterable, retrying in 5s...
+2025-10-28 20:02:39,251 - INFO - Updating subscribed topics to: frozenset({'driver-location'})
+2025-10-28 20:02:39,251 - ERROR - Unclosed AIOKafkaConsumer
+consumer: <aiokafka.consumer.consumer.AIOKafkaConsumer object at 0x76299ce176d0>
+2025-10-28 20:02:39,251 - ERROR - [x] Kafka consumer error: 'NoneType' object is not iterable, retrying in 5s...
