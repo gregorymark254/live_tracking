@@ -60,7 +60,7 @@ async def send_location_updates(driver_id, start_address, end_address):
 
     path_points = list(generate_path(start_lat, start_lng, end_lat, end_lng, steps=50))
 
-    producer = AIOKafkaProducer(bootstrap_servers="172.16.1.157:29092")
+    producer = AIOKafkaProducer(bootstrap_servers="0.0.0.0:29092")
     await producer.start()
     try:
         for lat, lng in path_points:
